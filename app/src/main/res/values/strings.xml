@@ -1,0 +1,36 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">TicTacToe Alma</string>
+
+    <!-- Login -->
+    <string name="player_name">Player name</string>
+    <string name="choose_avatar">Choose an avatar</string>
+    <string name="play">Play</string>
+
+    <!-- Opponent -->
+    <string name="choose_opponent">Choose your opponent</string>
+
+    <!-- TicTacToe -->
+    <string name="restart">Restart</string>
+    <string name="end_game">End Game</string>
+
+    <!-- Quiz -->
+    <string name="validate">To validate</string>
+    <string name="cancel">Cancel</string>
+    <string name="quiz_title">Quiz</string>
+
+    <!-- Simon -->
+    <string name="simon_play">Play</string>
+
+    <string name="title_opponent_list">Choose your opponent</string>
+    <string name="choose_opponent_label">Opponent O</string>
+    <string name="choose_opponent_placeholder">Select an opponent</string>
+    <string name="opponent_textfield_label">Opponent</string>
+    <string name="victories_nb">Victories : %1$d</string>
+
+    <!-- TicTacToe Screen -->
+    <string name="restart_game">Restart the game</string>
+    <string name="players_turn">The player’s turn: %1$s</string>
+    <string name="winner">WINNER</string>
+
+</resources>
